@@ -21,7 +21,7 @@ jobs:
         submodules: recursive
         persist-credentials: false
     - name: Install Foundry
-      uses: foundry-rs/foundry-toolchain@908c540300062bd5a7e473851cdb4282204cee09
+      uses: foundry-rs/foundry-toolchain@dba66c27052e63476d886f22216e119ba7e615bf
       with:
         version: ${{ env.FOUNDRY_VERSION }}
         cache: false
@@ -45,7 +45,7 @@ jobs:
       working-directory: evm
       run: forge build
     - name: Set up node
-      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+      uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
       with:
         node-version: '22'
         cache: npm
